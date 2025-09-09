@@ -1,0 +1,5 @@
+# Ignore downloaded packages
+*.deb
+
+# Ignore Selenium user data directory
+selenium_user_data/
